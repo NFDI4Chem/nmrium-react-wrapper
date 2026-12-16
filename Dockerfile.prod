@@ -24,7 +24,7 @@ RUN mkdir -p /app/releases/${RELEASE_VERSION} && \
     cp -r dist/* /app/releases/${RELEASE_VERSION}/
 
 # Production stage
-FROM nginx:1.30.9-alpine
+FROM nginx:stable-alpine
 
 # Copy built files from builder
 COPY --from=builder /app/dist /usr/share/nginx/html
