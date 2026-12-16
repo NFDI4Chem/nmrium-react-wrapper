@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.1](https://github.com/NFDI4Chem/nmrium-react-wrapper/compare/v1.3.0...v1.3.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* update nginx version to 1.30.9-alpine in Dockerfiles ([#323](https://github.com/NFDI4Chem/nmrium-react-wrapper/issues/323)) ([d2d1722](https://github.com/NFDI4Chem/nmrium-react-wrapper/commit/d2d17227d021d3f4ab9d34646f6cd7fb5985039f))
+* update nginx version to stable-alpine in Dockerfiles ([8ddb1f4](https://github.com/NFDI4Chem/nmrium-react-wrapper/commit/8ddb1f445a5630078d96b1dcd911c889ff3bc70d))
+* update README formatting and version links ([388fe0f](https://github.com/NFDI4Chem/nmrium-react-wrapper/commit/388fe0f10853af54b0aff91cfbf93ab8aeb0929f))
+
 ## [1.3.0](https://github.com/NFDI4Chem/nmrium-react-wrapper/compare/v1.2.0...v1.3.0) (2026-10-21)
 
 
