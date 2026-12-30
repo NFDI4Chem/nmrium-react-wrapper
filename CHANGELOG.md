@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.0](https://github.com/NFDI4Chem/nmrium-react-wrapper/compare/v1.3.1...v1.4.0) (2026-12-30)
+
+
+### Features
+
+* allow elucidate.nmrxiv.org to load spectra ([20106e8](https://github.com/NFDI4Chem/nmrium-react-wrapper/commit/20106e89fa3a11959feeb9db6d305505ceb33cbc))
+
 ## [1.3.1](https://github.com/NFDI4Chem/nmrium-react-wrapper/compare/v1.3.0...v1.3.1) (2026-12-16)
 
 
